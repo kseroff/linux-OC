@@ -1,0 +1,6 @@
+.//main.cpp
+
+.//writable_files.txt
+
+.//main
+

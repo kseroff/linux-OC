@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/brig2/MyCppProject/build",
+  "command": "/usr/bin/g++ -g -o CMakeFiles/laba1.dir/main.cpp.o -c /home/brig2/MyCppProject/src/laba1/main.cpp",
+  "file": "/home/brig2/MyCppProject/src/laba1/main.cpp"
+}
+]

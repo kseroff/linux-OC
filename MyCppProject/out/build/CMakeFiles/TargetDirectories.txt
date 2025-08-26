@@ -1,0 +1,3 @@
+/home/brig2/MyCppProject/out/build/CMakeFiles/laba7.dir
+/home/brig2/MyCppProject/out/build/CMakeFiles/edit_cache.dir
+/home/brig2/MyCppProject/out/build/CMakeFiles/rebuild_cache.dir
